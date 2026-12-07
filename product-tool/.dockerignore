@@ -1,0 +1,17 @@
+# This file is applied when product-tool is the context; use the repository-root
+# build command in the Dockerfile. Dockerfile-specific ignore below is authoritative.
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/.test-deps/
+**/.env
+**/.env.*
+**/*.sqlite3*
+**/*.csv
+**/*.ipynb
+**/model_cache/
+**/run_*/
+**/review_*/
+**/*.zip
+**/*.exe
+**/dist/

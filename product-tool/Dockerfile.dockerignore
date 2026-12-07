@@ -1,0 +1,14 @@
+# Source-only build context; invoked from repository root.
+**
+!multimodel_product_core.py
+!product-tool/
+!product-tool/backend/
+!product-tool/backend/**
+!product-tool/Dockerfile
+product-tool/backend/tests/**
+product-tool/backend/**/__pycache__/**
+product-tool/backend/**/.pytest_cache/**
+product-tool/backend/**/*.pyc
+product-tool/backend/**/.env*
+product-tool/backend/**/*.sqlite*
+product-tool/backend/**/*.db*

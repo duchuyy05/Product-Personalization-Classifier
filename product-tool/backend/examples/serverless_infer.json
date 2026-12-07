@@ -1,0 +1,12 @@
+{
+  "input": {
+    "op": "infer",
+    "batch_id": "test-image-001",
+    "images": [
+      {
+        "url": "https://your-site/replace-with-real-image.jpg"
+      }
+    ],
+    "save_annotations": false
+  }
+}

@@ -1,0 +1,27 @@
+# Additional body-review model · worker 0.1.6
+
+NudeNet 320n weights are obtained from the official `nudenet==3.4.2` PyPI wheel.
+The application extracts only `nudenet/320n.onnx` and the license text. It does
+not install or import the wheel's Python package or Ultralytics.
+
+- Upstream: https://github.com/notAI-tech/NudeNet/tree/v3
+- Package: https://pypi.org/project/nudenet/3.4.2/
+- Archive SHA-256: `5937dbd84e5d8e5de038f08ffea5a1bb50a08475776bf2b4795914ce0eaf0331`
+- ONNX SHA-256: `c15d8273adad2d0a92f014cc69ab2d6c311a06777a55545f2c4eb46f51911f0f`
+- Bundled license: GNU AGPL v3: third_party/NUDENET_LICENSE.txt.
+
+The package metadata reports MIT, **but the LICENSE inside the wheel and the
+upstream repository contain AGPL-3.0**. Preserve that license and review the
+applicable upstream/weight terms before company distribution or deployment;
+do not describe these weights as MIT-only based on package metadata. This
+notice does not relicense unrelated project files or resolve the discrepancy.
+
+Our ONNX adapter follows the published input/output contract: 320-pixel square,
+bottom/right zero padding, the file-input path's effective BGR channel order,
+18 ordered detector classes, center-format boxes. Class-aware suppression is
+used to retain overlapping chest and abdomen regions. The original detector's
+scores are evidence only; company review labels use additional visual context.
+
+This addition detects selected body regions. It is not a complete general body
+detector, authenticity verifier or guarantee that a platform permits a listing.
+No claim is made that the model's scores are calibrated on printed products.
